@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seoul-gimpo-massage.shop/sitemap.xml
+Sitemap: https://jeongug-queenmassage.shop/sitemap.xml
